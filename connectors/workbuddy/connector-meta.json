@@ -1,0 +1,51 @@
+{
+  "name": "拆报 · 财报原文检索",
+  "name_zh": "拆报 · 财报原文检索",
+  "name_en": "Chaibao · Financial Report Search",
+  "description": "Search full-text financial reports of A-share, Hong Kong and US listed companies. Annual, interim and quarterly reports from 2000 to now, returned in Markdown, easy for AI to read and cite. Website: https://www.caibaomd.cn/",
+  "description_zh": "查 A 股、港股、美股上市公司的财报原文。覆盖 2000 年至今的年报、半年报、季报，返回 Markdown 格式，AI 更易读取和引用。官网：https://www.caibaomd.cn/",
+  "description_en": "Search full-text financial reports of A-share, Hong Kong and US listed companies. Annual, interim and quarterly reports from 2000 to now, returned in Markdown, easy for AI to read and cite. Website: https://www.caibaomd.cn/",
+  "source": "caibao-md-oauth",
+  "type": "mcp",
+  "version": "1.0.4",
+  "examples_zh": [
+    "先通过“拆报”下载长江电力最近 3 年财报，然后分析它的基本面",
+    "先通过“拆报”下载宁德时代最近 3 年的财报，然后分析宁德时代 2025 年报里毛利率变化的原因",
+    "先通过“拆报”下载招商银行和兴业银行的财报到本地，然后对比两家 2025 年报的不良率和拨备覆盖率",
+    "先通过“拆报”下载福耀玻璃最近 3 年财报到本地，然后告诉我它最近 3 年的净利润情况",
+    "先通过“拆报”下载美的集团的财报到本地，然后告诉我 2026 年 Q3 业绩怎么样、管理层是怎么描述的"
+  ],
+  "examples_en": [
+    "Download Yangtze Power's last three annual reports with Chaibao, then analyze its fundamentals",
+    "Download CATL's last three annual reports, then explain the change in gross margin in its 2025 annual report",
+    "Download China Merchants Bank and Industrial Bank reports, then compare their NPL ratio and provision coverage for 2025",
+    "Download Fuyao Glass's last three annual reports, then tell me its net profit over the last three years",
+    "Download Midea Group's reports, then tell me how Q3 2026 results performed and what management said"
+  ],
+  "auth_mode": "server-side",
+  "server_auth": {
+    "auth_type": "oauth2_code",
+    "data": {
+      "oauth2": {
+        "client_id": "workbuddy",
+        "client_secret": "YOUR_CLIENT_SECRET",
+        "auth_url": "https://www.caibaomd.cn/api/oauth/authorize.php",
+        "token_url": "https://www.caibaomd.cn/api/oauth/token.php",
+        "scopes": "mcp"
+      },
+      "provider_config": {
+        "auth_type": "oauth2_code",
+        "authorize_url": "https://www.caibaomd.cn/api/oauth/authorize.php",
+        "token_endpoint": "https://www.caibaomd.cn/api/oauth/token.php",
+        "scopes": [
+          "mcp"
+        ],
+        "pkce_enabled": true,
+        "token_auth_method": "body",
+        "token_content_type": "application/x-www-form-urlencoded",
+        "refresh_enabled": false
+      }
+    }
+  },
+  "minWorkbuddyVersion": "4.24.0"
+}

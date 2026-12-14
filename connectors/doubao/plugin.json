@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "caibao-md",
+  "version": "1.0.4",
+  "description": "查 A 股、港股、美股上市公司的财报原文。覆盖 2000 年至今的年报、半年报、季报，返回 Markdown 格式，AI 更易读取和引用。",
+  "extensions": {
+    "com.doubao": {
+      "displayName": {
+        "zh": "拆报 · 财报原文检索",
+        "en": "Chaibao Financial Reports"
+      },
+      "displayDescription": {
+        "zh": "查 A 股、港股、美股上市公司的财报原文。覆盖 2000 年至今的年报、半年报、季报，返回 Markdown 格式，AI 更易读取和引用。",
+        "en": "Search original filings of A-share, Hong Kong and US listed companies back to 2000. Returned as Markdown, easier for AI to read and cite."
+      },
+      "icon": "./com.doubao/assets/plugin-icon.png",
+      "mcpServers": {
+        "caibao-md": {
+          "displayName": {
+            "zh": "拆报财报服务",
+            "en": "Chaibao Reports Service"
+          },
+          "displayDescription": {
+            "zh": "查询财报清单与章节目录，读取指定章节正文，或取 Markdown 全文下载链接。",
+            "en": "List reports, read outlines and sections, or get a Markdown download link."
+          }
+        }
+      },
+      "privacyPolicyUrl": "https://www.caibaomd.cn/privacy.html",
+      "isMinorIncluded": "false"
+    }
+  }
+}

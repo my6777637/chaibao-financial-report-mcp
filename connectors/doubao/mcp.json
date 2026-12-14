@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "caibao-md": {
+      "type": "streamable-http",
+      "url": "https://www.caibaomd.cn/api/v0.1/mcp.php"
+    }
+  }
+}

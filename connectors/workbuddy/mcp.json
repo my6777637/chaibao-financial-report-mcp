@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "caibao-md-oauth": {
+      "type": "streamableHttp",
+      "url": "https://www.caibaomd.cn/api/v0.1/mcp.php",
+      "timeout": 30000
+    }
+  }
+}
